@@ -1,0 +1,4 @@
+*.exe
+*.test
+tinta-relay
+test_output.txt

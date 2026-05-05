@@ -1,0 +1,16 @@
+{
+  "auth_key": "4qdad0Rg7LglA4maM1dMBIZusXr69msQ",
+  "endpoints": [
+    "https://script.google.com/macros/s/AKfycbx7uYdY1HF6g3_Fo7iJLAfdXXqpIZTAsVamUhw6nokld7ehFMXgnbTF0tQO3SqgOgAi/exec",
+    "https://script.google.com/macros/s/AKfycbyAz72FXHJ9y-XKAqCCBLibGEfDASW5sZqTxvvr-iXzv2zKHhXYwNduK_xp3mJU0x1W/exec",
+    "https://script.google.com/macros/s/AKfycbxUwn6gt7MnuakssWOVFe2Fm0RlXhm3JtqyhCYR_etY9N6d2U-9mi5YY-JZUiKbVWnE/exec",
+    "https://script.google.com/macros/s/AKfycbz-w5BDd3_XSk7cy1-uLr1NZtaXZZJ_gd_8-cdYPAOuIqPjuOPfHQVpAfGNIZYqXnm8/exec",
+    "https://script.google.com/macros/s/AKfycbzJqd8bzyKG3NfxX5w_4p0CFWr-u186eyneGnxLYrEjl1YNI0S-S5W42PHHkKBJi7cl/exec"
+  ],
+  "http_port": 8080,
+  "socks5_port": 1080,
+  "set_system_proxy": true,
+  "hedge_delay_ms": 4000,
+  "retest_interval_s": 300,
+  "request_timeout_s": 25
+}

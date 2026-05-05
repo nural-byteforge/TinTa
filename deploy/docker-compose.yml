@@ -1,0 +1,27 @@
+services:
+  tinta-relay:
+    build:
+      context: ../relay
+      dockerfile: Dockerfile
+    image: tinta-relay:latest
+    restart: unless-stopped
+    environment:
+      - VPS_KEY=${VPS_KEY}
+    ports:
+      - "127.0.0.1:8080:8080"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:8080/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run
+    environment:
+      - TUNNEL_TOKEN=${CF_TUNNEL_TOKEN}
+    depends_on:
+      tinta-relay:
+        condition: service_healthy

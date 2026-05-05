@@ -1,0 +1,17 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #0d0d1a; color: #ccc; font-family: system-ui, sans-serif; font-size: 13px; }
+.header { background: #111; padding: 10px 14px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #222; }
+.title { color: #fff; font-weight: bold; font-size: 14px; }
+.badge { padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: bold; background: #555; color: #ccc; }
+.badge.connected { background: #4CAF50; color: #000; }
+.badge.error { background: #c0392b; color: #fff; }
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 12px; }
+.stat { background: #1a1a2e; border-radius: 6px; padding: 10px; text-align: center; }
+.stat-value { font-size: 18px; font-weight: bold; color: #fff; }
+.stat-label { font-size: 10px; color: #888; margin-top: 2px; }
+.ep-list { padding: 0 12px 12px; display: flex; flex-direction: column; gap: 4px; }
+.ep { background: #1a1a2e; border-radius: 4px; padding: 6px 10px; display: flex; justify-content: space-between; align-items: center; font-size: 11px; }
+.ep-url { color: #aaa; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 220px; }
+.ep-state.healthy { color: #4CAF50; }
+.ep-state.unhealthy { color: #ef9a9a; }
+.ep-state.quota_exhausted { color: #ffb74d; }

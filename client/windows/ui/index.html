@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TinTa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header">
+    <span class="title">TinTa</span>
+    <span id="badge" class="badge">CONNECTING</span>
+  </div>
+  <div class="stats">
+    <div class="stat">
+      <div id="ep-ok" class="stat-value">–</div>
+      <div class="stat-label">endpoints OK</div>
+    </div>
+    <div class="stat">
+      <div id="avg-latency" class="stat-value">–</div>
+      <div class="stat-label">avg latency</div>
+    </div>
+  </div>
+  <div class="ep-list" id="ep-list"></div>
+  <script src="app.js"></script>
+</body>
+</html>
